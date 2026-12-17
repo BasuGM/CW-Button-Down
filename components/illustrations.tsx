@@ -5,7 +5,7 @@ export function Scribble({ className = "" }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 220 36"
-      className={`pointer-events-none absolute top-[70%] -left-[6%] h-[0.38em] w-[112%] ${className}`}
+      className={`pointer-events-none absolute top-[65%] -left-[15%] h-[0.58em] w-[130%] ${className}`}
       aria-hidden="true"
     >
       <path

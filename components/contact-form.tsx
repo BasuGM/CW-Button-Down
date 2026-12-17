@@ -67,8 +67,9 @@ export function ContactForm() {
             </select>
           </div>
           <div className="space-y-2">
-            <label htmlFor="yourusername" className="block text-lg font-semibold">
-              Button Down username <span className="font-normal text-muted-foreground">(if you have one)</span>
+            <label htmlFor="yourusername" className="block text-lg font-semibold leading-snug">
+              Button Down username{" "}
+              <span className="font-normal whitespace-nowrap text-muted-foreground">(if you have one)</span>
             </label>
             <input id="yourusername" name="yourusername" type="text" placeholder="your-newsletter" className={fieldClass} />
           </div>

@@ -73,9 +73,9 @@ export function PricingCalculator() {
         : `$${price}/month.`;
 
   return (
-    <div className="mx-auto mb-20 max-w-screen-xl px-4 text-lg">
-      <div className="mx-auto rounded-xl border border-[#d1d5dc] bg-[#f3f4f6] px-6 py-8 shadow-sm lg:-mx-12">
-        <h2 className="mt-4 text-center text-xl font-bold">About how many subscribers do you have?</h2>
+    <div className="mx-auto mb-20 max-w-3xl px-4 text-lg">
+      <div className="mx-auto rounded-xl border border-black/10 bg-[#f3f4f6] px-6 py-8 shadow-sm">
+        <h2 className="mt-4 text-center text-2xl font-bold md:text-3xl">About how many subscribers do you have?</h2>
         <div className="mx-auto mt-4 max-w-sm px-4">
           <input
             type="range"
@@ -105,8 +105,8 @@ export function PricingCalculator() {
             <span>subscribers</span>
           </div>
         </div>
-        <h2 className="mt-8 text-center text-xl">Button Down will cost you:</h2>
-        <h2 className="mx-auto mt-6 max-w-xl text-center text-3xl font-black leading-none tracking-[-0.03em] lg:text-4xl">{headline}</h2>
+        <h2 className="mt-8 text-center text-2xl font-bold md:text-3xl">Button Down will cost you:</h2>
+        <h2 className="mx-auto mt-6 max-w-xl text-center text-3xl font-bold leading-10 lg:text-4xl">{headline}</h2>
         <div className="grid gap-x-8 px-4 pt-8 pb-4 text-foreground md:px-8 md:pb-8 lg:grid-cols-2">
           <div>
             <div className="col-span-2 font-bold">That price includes:</div>

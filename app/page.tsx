@@ -21,16 +21,16 @@ export default function HomePage() {
       <div className="mt-20 mb-10 items-start justify-center lg:flex">
         <div className="mb-16 w-full">
           <div className="mb-10 -mt-10 w-full">
-            <div className="relative -mt-12 flex w-full items-start pb-8 lg:mt-0 lg:pb-16">
+            <div className="relative -mt-12 flex w-full items-start pb-8 lg:mt-0 lg:pb-20">
               <HeroLeft className="pointer-events-none absolute top-2 left-1 z-0 h-24 w-24 md:hidden" />
-              <HeroLeft className="mt-6 hidden w-[260px] shrink-0 xl:w-[320px] lg:block" />
-              <div className="relative z-10 flex-1 px-4 pt-20 pb-4 md:px-8 md:pt-16 lg:px-6">
+              <div className="relative z-0 hidden min-w-0 flex-1 pr-2 md:block">
+                <HeroLeft className="h-auto w-full" />
+              </div>
+              <div className="relative z-10 w-full flex-1 px-4 pt-16 pb-4 md:px-6 md:pt-20">
                 <div className="text-center font-black text-foreground">
-                  <h1 className="text-4xl font-black leading-none tracking-[-0.04em] md:text-6xl lg:text-[96px] lg:leading-none">
-                    <span className="lg:block">Your newsletter. </span>
-                    <span className="lg:block">Built for the long haul. </span>
-                    <span className="lg:block">
-                      Built for{" "}
+                  <h1 className="text-4xl leading-none font-black tracking-[-0.04em] text-balance md:text-6xl lg:text-8xl lg:leading-none">
+                    <span className="relative z-10 block leading-none md:-mx-14 md:text-7xl md:leading-none 2xl:-mx-20 2xl:text-8xl 2xl:leading-none">
+                      <span className="whitespace-nowrap">Your newsletter.</span> Built for the long haul. Built for{" "}
                       <span className="relative whitespace-nowrap">
                         you.
                         <Scribble />
@@ -42,8 +42,10 @@ export default function HomePage() {
                   Join a newsletter platform that cares about your success – and won’t get in your way.
                 </h2>
               </div>
+              <div className="relative z-0 hidden min-w-0 flex-1 pl-6 md:block">
+                <HeroRight className="h-auto w-full" />
+              </div>
               <HeroRight className="pointer-events-none absolute top-1 right-1 z-0 h-24 w-24 md:hidden" />
-              <HeroRight className="mt-4 hidden w-[260px] shrink-0 xl:w-[320px] lg:block" />
             </div>
           </div>
         </div>
@@ -214,7 +216,7 @@ export default function HomePage() {
 
       <h2 className={sectionTitle}>Busy? Let us handle it.</h2>
       <div className="relative flex w-full flex-col items-center justify-center px-4 py-8 sm:px-8 md:block">
-        <div className="mx-auto max-w-prose px-4 lg:max-w-[720px]">
+        <div className="mx-auto max-w-prose px-4 lg:max-w-3xl">
           <p className="mb-10 text-left text-2xl">
             Groaning about the possibility of migrating your whole list? Afraid something will get lost or broken?
           </p>
