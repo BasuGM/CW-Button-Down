@@ -9,7 +9,7 @@ export default function LoginPage() {
     <main className="mx-auto flex w-full max-w-md flex-1 flex-col px-4 pt-32 pb-24">
       <h1 className="text-center text-4xl font-black tracking-[-0.03em]">Log in</h1>
       <p className="mt-4 text-center text-gray-600">
-        This form is visual only. It does not check a password or contact Buttondown.
+        This form is visual only. It does not check a password or contact Button Down.
       </p>
       <form
         className="mt-8 space-y-4 rounded-xl border border-border bg-card p-6"

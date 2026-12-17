@@ -26,7 +26,7 @@ export default function HomePage() {
               <HeroLeft className="mt-6 hidden w-[260px] shrink-0 xl:w-[320px] lg:block" />
               <div className="relative z-10 flex-1 px-4 pt-20 pb-4 md:px-8 md:pt-16 lg:px-6">
                 <div className="text-center font-black text-foreground">
-                  <h1 className="text-4xl leading-[0.92] tracking-[-0.04em] md:text-6xl lg:text-7xl 2xl:text-8xl">
+                  <h1 className="text-4xl font-black leading-none tracking-[-0.04em] md:text-6xl lg:text-[96px] lg:leading-none">
                     <span className="lg:block">Your newsletter. </span>
                     <span className="lg:block">Built for the long haul. </span>
                     <span className="lg:block">
@@ -58,7 +58,7 @@ export default function HomePage() {
       <div className="mx-4 max-w-2xl space-y-10 md:mx-auto [&_p]:text-2xl [&_p]:leading-snug">
         <Quote name="Sav Tripodi" href="/testimonials">
           “Mailchimp lost me due to their inferior product and the nightmarish merry-go-around experience with their
-          overseas support team. Buttondown won me over with their{" "}
+          overseas support team. Button Down won me over with their{" "}
           <Highlight>superior product and second to none customer service.</Highlight>”
         </Quote>
         <p>
@@ -89,7 +89,7 @@ export default function HomePage() {
         </p>
         <p>That’s where we come in.</p>
         <Quote name="Clive Thompson" href="/blog/clive-thompson">
-          “I also frankly appreciated that [Buttondown] was <Highlight>just a newsletter backend service</Highlight>,
+          “I also frankly appreciated that [Button Down] was <Highlight>just a newsletter backend service</Highlight>,
           and wasn’t trying to transform itself into a full-on social network or curated feed. I’ve been around tech
           long enough to have seen how VC ‘growth at all costs’ pressure can deform publishing technologies. I didn’t
           want to sign on with a place that was going to pursue that metastatic overgrowth.”
@@ -105,7 +105,7 @@ export default function HomePage() {
             </div>
             <h3 className="text-2xl font-bold">Focused on your success.</h3>
             <p className="text-xl">
-              We prioritize our product roadmap from our customer feedback, not our own agenda. We use Buttondown for
+              We prioritize our product roadmap from our customer feedback, not our own agenda. We use Button Down for
               our own mailing lists. And we don’t take fees from your{" "}
               <Link className="text-brand underline" href="/features/paid-subscriptions">
                 paid subscribers
@@ -137,7 +137,7 @@ export default function HomePage() {
             <FeatureHaul className="w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:hover:scale-110" />
             <h3 className="text-2xl font-bold">In it for the long haul.</h3>
             <p className="text-xl">
-              As a small, independent business, we want Buttondown to be our life’s work. We have plans in place for
+              As a small, independent business, we want Button Down to be our life’s work. We have plans in place for
               the really long term. No, longer than that. <em>Longer.</em>
             </p>
           </article>
@@ -153,7 +153,7 @@ export default function HomePage() {
               </Link>
             </h3>
             <p className="text-xl">
-              You need your email to work. Fortunately, Buttondown’s deliverability is among the highest in the
+              You need your email to work. Fortunately, Button Down’s deliverability is among the highest in the
               industry, and our spam protection is best-in-class. Our robust personalization &amp;{" "}
               <Link className="text-brand underline" href="/features/automation">
                 automation
@@ -172,7 +172,7 @@ export default function HomePage() {
               everybody &amp; collaborate on larger initiatives – with no per-seat charge.
             </p>
             <p className="text-xl">
-              Want to extend Buttondown’s functionality? Our{" "}
+              Want to extend Button Down’s functionality? Our{" "}
               <Link className="text-brand underline" href="/features/api">
                 API
               </Link>{" "}
@@ -188,7 +188,7 @@ export default function HomePage() {
             </h3>
             <p className="text-xl">
               No matter if you’re just getting started with a side hobby or you have an audience of millions,
-              Buttondown will meet your needs.
+              Button Down will meet your needs.
             </p>
             <p className="text-xl">
               Connect your email to{" "}
@@ -235,7 +235,7 @@ export default function HomePage() {
 
       <div className="mt-10 text-center md:pt-12">
         <div className="px-2 text-xl">
-          Buttondown is the <em>last</em> email platform you’ll switch to.
+          Button Down is the <em>last</em> email platform you’ll switch to.
         </div>
         <div className="my-16">
           <PillLink href="/register">Join your last newsletter platform</PillLink>

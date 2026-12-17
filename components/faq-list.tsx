@@ -52,7 +52,7 @@ const faqs = [
     ),
   },
   {
-    q: "Who runs Buttondown?",
+    q: "Who runs Button Down?",
     a: (
       <p>
         We’re a small team of engineers, writers, and designers who are passionate about making emails better, fully
@@ -70,7 +70,7 @@ const faqs = [
     ),
   },
   {
-    q: "How do people feel after switching to Buttondown?",
+    q: "How do people feel after switching to Button Down?",
     a: <p>Ask them yourself!</p>,
   },
   {

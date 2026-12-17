@@ -31,9 +31,9 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Buttondown — Newsletter software for people like you",
+  title: "Button Down — Newsletter software for people like you",
   description:
-    "Buttondown is the last email platform you'll migrate to. We're focused on your success, not on bleeding you dry.",
+    "Button Down is the last email platform you'll migrate to. We're focused on your success, not on bleeding you dry.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

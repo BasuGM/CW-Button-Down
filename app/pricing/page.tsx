@@ -6,7 +6,7 @@ import { PricingCalculator } from "@/components/pricing-calculator";
 import { Quote } from "@/components/quote";
 
 export const metadata: Metadata = {
-  title: "Buttondown: Pricing",
+  title: "Button Down: Pricing",
   description: "A full breakdown of our pricing plans, including add-ons and discounts.",
 };
 
@@ -36,7 +36,7 @@ export default function PricingPage() {
           <PricingCalculator />
           <div className="my-16 flex justify-center">
             <PillLink href="/register" className="rounded-lg px-8 py-3 text-lg font-semibold hover:scale-100">
-              Get started with Buttondown
+              Get started with Button Down
             </PillLink>
           </div>
           <div className="mx-auto max-w-[65ch] px-4">
@@ -45,7 +45,7 @@ export default function PricingPage() {
           </div>
           <div className="mx-auto mt-16 max-w-2xl space-y-16 px-4">
             <Quote name="Nick Disabato, Draft">
-              It’s been massively simpler &amp; easier running things with Buttondown. Stuff gets queued easier,
+              It’s been massively simpler &amp; easier running things with Button Down. Stuff gets queued easier,
               deliverability is higher, bugs are fewer.
             </Quote>
             <Quote name="Tim Van Damme, Max Voltar Keyboard Club">
@@ -55,7 +55,7 @@ export default function PricingPage() {
           </div>
           <div className="mt-10 text-center">
             <p className="px-2 text-xl">
-              Buttondown is the <em>last</em> email platform you’ll switch to.
+              Button Down is the <em>last</em> email platform you’ll switch to.
             </p>
             <div className="my-16">
               <PillLink href="/register">Join your last newsletter platform</PillLink>

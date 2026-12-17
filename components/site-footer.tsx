@@ -20,7 +20,7 @@ export function SiteFooter() {
           <div className="space-y-4 text-center sm:text-left">
             <Link href="/" className="inline-flex items-center gap-2 text-lg font-semibold">
               <Logo className="size-7" />
-              Buttondown
+              Button Down
             </Link>
             <p className="mx-auto max-w-xs text-muted-foreground sm:mx-0">
               The <em>last</em> email platform you’ll switch to.
@@ -61,7 +61,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-12 flex flex-col gap-3 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Buttondown. All rights reserved; have a lovely day.</p>
+          <p>© 2026 Button Down. All rights reserved; have a lovely day.</p>
           <div className="flex gap-4">
             <Link href="/terms" className="hover:text-foreground">
               Terms of service

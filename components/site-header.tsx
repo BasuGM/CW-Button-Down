@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { Logo } from "@/components/logo";
 import { featureLinks, resourceLinks, searchLinks } from "@/lib/site";
@@ -87,6 +88,8 @@ function Menu({
 }
 
 export function SiteHeader() {
+  const pathname = usePathname();
+  const hideSignup = pathname === "/pricing" || pathname === "/pricing/";
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const searchId = useId();
@@ -119,7 +122,7 @@ export function SiteHeader() {
               className="inline-flex items-center gap-2 px-3 py-1 text-sm font-bold whitespace-nowrap transition-all hover:bg-transparent hover:text-brand"
             >
               <Logo />
-              <span className="hidden font-semibold md:block">Buttondown</span>
+              <span className="hidden font-semibold md:block">Button Down</span>
             </Link>
             <nav aria-label="Main" className="relative hidden items-center md:flex">
               <ul className="flex items-center gap-0.5">
@@ -150,12 +153,14 @@ export function SiteHeader() {
                 Log in
               </span>
             </Link>
-            <Link href="/register">
-              <span className="block rounded-full bg-brand px-3 py-1 text-sm font-semibold whitespace-nowrap text-white transition-all hover:bg-brand-hover">
-                <span className="hidden md:block">Build your newsletter</span>
-                <span className="block md:hidden">Sign up</span>
-              </span>
-            </Link>
+            {hideSignup ? null : (
+              <Link href="/register">
+                <span className="block rounded-full bg-brand px-3 py-1 text-sm font-semibold whitespace-nowrap text-white transition-all hover:bg-brand-hover">
+                  <span className="hidden md:block">Build your newsletter</span>
+                  <span className="block md:hidden">Sign up</span>
+                </span>
+              </Link>
+            )}
           </div>
         </div>
       </div>

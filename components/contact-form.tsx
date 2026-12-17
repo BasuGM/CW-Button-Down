@@ -45,7 +45,7 @@ export function ContactForm() {
               id="youremail"
               name="youremail"
               type="email"
-              placeholder="support@buttondown.com"
+              placeholder="you@example.com"
               className={fieldClass}
             />
           </div>
@@ -68,7 +68,7 @@ export function ContactForm() {
           </div>
           <div className="space-y-2">
             <label htmlFor="yourusername" className="block text-lg font-semibold">
-              Buttondown username <span className="font-normal text-muted-foreground">(if you have one)</span>
+              Button Down username <span className="font-normal text-muted-foreground">(if you have one)</span>
             </label>
             <input id="yourusername" name="yourusername" type="text" placeholder="your-newsletter" className={fieldClass} />
           </div>
