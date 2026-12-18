@@ -4,15 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { Logo } from "@/components/logo";
-import { featureLinks, resourceLinks, searchLinks } from "@/lib/site";
-
-function Caret() {
-  return (
-    <svg viewBox="0 0 12 12" className="size-3" aria-hidden="true">
-      <path d="M2.2 4.2 6 8l3.8-3.8" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
-  );
-}
+import { NavMenu } from "@/components/nav-menu";
+import { searchLinks } from "@/lib/site";
 
 function SearchIcon() {
   return (
@@ -23,77 +16,24 @@ function SearchIcon() {
   );
 }
 
-function Menu({
-  label,
-  links,
-}: {
-  label: string;
-  links: readonly { href: string; label: string }[];
-}) {
-  const [open, setOpen] = useState(false);
-  const rootRef = useRef<HTMLLIElement>(null);
-  const panelId = useId();
-
-  useEffect(() => {
-    if (!open) return;
-    function onPointer(event: MouseEvent) {
-      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
-    }
-    function onKey(event: KeyboardEvent) {
-      if (event.key === "Escape") setOpen(false);
-    }
-    document.addEventListener("mousedown", onPointer);
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("mousedown", onPointer);
-      document.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
-
-  return (
-    <li className="relative" ref={rootRef}>
-      <button
-        type="button"
-        className="flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-1 text-sm font-semibold transition-all hover:bg-muted data-[open=true]:bg-muted"
-        aria-expanded={open}
-        aria-controls={panelId}
-        data-open={open}
-        onClick={() => setOpen((value) => !value)}
-      >
-        {label}
-        <Caret />
-      </button>
-      {open ? (
-        <div
-          id={panelId}
-          className="absolute left-0 top-[calc(100%+8px)] z-30 min-w-56 rounded-xl border border-border bg-white p-2 shadow-sm"
-        >
-          <ul className="flex flex-col">
-            {links.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="block rounded-full px-3 py-1.5 text-sm font-semibold hover:bg-muted"
-                  onClick={() => setOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
-    </li>
-  );
-}
-
 export function SiteHeader() {
   const pathname = usePathname();
   const hideSignup = pathname === "/pricing" || pathname === "/pricing/";
   const [searchOpen, setSearchOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [query, setQuery] = useState("");
   const searchId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    function onScroll() {
+      const next = window.scrollY > 0;
+      setScrolled((current) => (current === next ? current : next));
+    }
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (!searchOpen) return;
@@ -113,7 +53,11 @@ export function SiteHeader() {
   );
 
   return (
-    <header className="font-system fixed top-0 right-0 left-0 z-20 py-2">
+    <header
+      className={`font-system fixed top-0 right-0 left-0 z-20 py-2 transition-all duration-200 ${
+        scrolled ? "border-b border-border bg-sidebar" : ""
+      }`}
+    >
       <div className="pr-3 lg:mx-auto">
         <div className="flex max-w-full items-center">
           <div className="flex min-w-0 flex-shrink items-center gap-2">
@@ -125,10 +69,7 @@ export function SiteHeader() {
               <span className="hidden font-semibold md:block">Button Down</span>
             </Link>
             <nav aria-label="Main" className="relative hidden items-center md:flex">
-              <ul className="flex items-center gap-0.5">
-                <Menu label="Features" links={featureLinks} />
-                <Menu label="Resources" links={resourceLinks} />
-              </ul>
+              <NavMenu onSearch={() => setSearchOpen(true)} />
             </nav>
           </div>
           <div className="flex flex-1 items-center justify-end gap-1 md:gap-3">
